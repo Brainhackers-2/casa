@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Témoignages | Casamance Discovery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="casa.CSS">
+</head>
+<body>
+    
+     <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48Y2lyY2xlIGN4PSIyNSIgY3k9IjI1IiByPSIyMyIgZmlsbD0iIzJhNmQzOCIgc3Ryb2tlPSIjZmZkNDQ0IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjUgMTBjLTMgMC01IDItNSA1YTMgMyAwIDAgMCA2IDAgYzAtMy0yLTUtNS01em0wIDM1Yy0xMCAwLTE4LTgtMTgtMTggMC0xMCA4LTE4IDE4LTE4IDEwIDAgMTggOCAxOCAxOCAwIDEwLTggMTgtMTggMTh6IiBmaWxsPSIjZmZkNDQ0Ii8+PHBhdGggZD0iTTM1IDI1YTEwIDEwIDAgMSAxLTIwIDAgMTAgMTAgMCAwIDEgMjAgMHoiIGZpbGw9IiNmZmQiLz48L3N2Zz4=" alt="Logo Casamance">
+                    <h1>Casamance Découverte</h1>
+                </div>
+                
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="casamance.html"><i class="fas fa-home"></i> ACCUEIL</a></li>
+                        
+                        <li class="dropdown">
+                            <a href="#"><i class="fas fa-compass"></i> DÉCOUVRIR <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-content">
+                                <a href="à visiter.html"><i class="fas fa-map-marked-alt"></i> À VISITER</a>
+                                <a href="Activité.html"><i class="fas fa-hiking"></i> ACTIVITÉS</a>
+                            </div>
+                        </li>
+                        
+                        <li><a href="reservation.html"><i class="fas fa-calendar-check"></i> RÉSERVER</a></li>
+                        
+                        <li class="dropdown">
+                            <a href="#"><i class="fas fa-star"></i> TÉMOIGNAGES <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-content">
+                                <a href="Avis.html"><i class="fas fa-comment"></i> VOS AVIS</a>
+                                <a href="gallerie.html"><i class="fas fa-camera"></i> GALLERIE</a>
+                            </div>
+                        </li>
+                        
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> CONTACT</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="language-selector">
+                    <select>
+                        <option>Français</option>
+                        <option>English</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="zoro">
+        <div class="zoro-content">
+        <h1>Contactez-nous</h1>
+        <p>Nous serons ravis de vous aider à découvrir la Casamance 🌴</p>
+        </div>
+    </section>
+
+    <section class="contact-container">
+        <div class="contact-form">
+            <h2>Envoyez-nous un message</h2>
+            <!-- 🔥 Formulaire FormSubmit -->
+            <form action="https://formspree.io/f/mrboepaw" method="POST">
+                <!-- Protection contre le spam -->
+                <input type="hidden" name="_captcha" value="false">
+                <!-- Redirection après envoi -->
+                <input type="hidden" name="_next" value="https://ton-site.com/merci.html">
+
+                <label for="name">Nom complet :</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Adresse Email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Nos coordonnées</h2>
+            <ul>
+                <li><strong>Adresse :</strong> Ziguinchor, Casamance, Sénégal</li>
+                <li><strong>Téléphone :</strong> +221 77 123 45 67</li>
+                <li><strong>Email :</strong> contact@casamance-tourisme.com</li>
+            </ul>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3996.857063123322!2d-16.271!3d12.56!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec3a2b3b9e1d1f3%3A0x3d8dd6b4c1e2ccf!2sZiguinchor!5e0!3m2!1sfr!2ssn!4v1672839106123"
+                    width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Animation légère lors du chargement
+document.addEventListener("DOMContentLoaded", () => {
+    document.body.style.opacity = "0";
+    setTimeout(() => {
+        document.body.style.transition = "opacity 1.2s ease";
+        document.body.style.opacity = "1";
+    }, 200);
+});
+
+    </script>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Casamance Découverte</h3>
+                    <p>Votre guide complet pour explorer la région naturelle et culturelle du Sénégal.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-home"></i> Accueil</a></li>
+                        <li><a href="#"><i class="fas fa-compass"></i> Découvrir</a></li>
+                        <li><a href="#"><i class="fas fa-map-marked-alt"></i> À Visiter</a></li>
+                        <li><a href="#"><i class="fas fa-hiking"></i> Activités</a></li>
+                        <li><a href="#"><i class="fas fa-calendar-check"></i> Réserver</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@casamance-decouverte.com</li>
+                        <li><i class="fas fa-phone"></i> +221 33 123 45 67</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ziguinchor, Casamance, Sénégal</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Casamance Découverte - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

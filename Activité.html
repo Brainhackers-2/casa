@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Activités - Casamance Découverte</title>
+    <meta name="description" content="Découvrez toutes les activités touristiques en Casamance : plages, nature, culture, sports et bien-être">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="casa.CSS">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48Y2lyY2xlIGN4PSIyNSIgY3k9IjI1IiByPSIyMyIgZmlsbD0iIzJhNmQzOCIgc3Ryb2tlPSIjZmZkNDQ0IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMjUgMTBjLTMgMC01IDItNSA1YTMgMyAwIDAgMCA2IDAgYzAtMy0yLTUtNS01em0wIDM1Yy0xMCAwLTE4LTgtMTgtMTggMC0xMCA4LTE4IDE4LTE4IDEwIDAgMTggOCAxOCAxOCAwIDEwLTggMTgtMTggMTh6IiBmaWxsPSIjZmZkNDQ0Ii8+PHBhdGggZD0iTTM1IDI1YTEwIDEwIDAgMSAxLTIwIDAgMTAgMTAgMCAwIDEgMjAgMHoiIGZpbGw9IiNmZmQiLz48L3N2Zz4=" alt="Logo Casamance Découverte">
+                    <h1>Casamance Découverte</h1>
+                </div>
+                
+                <button class="menu-toggle" id="mobile-menu" aria-label="Menu mobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <nav id="main-nav" aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="casamance.html"><i class="fas fa-home"></i> ACCUEIL</a></li>
+                        
+                        <li class="dropdown">
+                            <a href="#" aria-expanded="false" aria-haspopup="true"><i class="fas fa-compass"></i> DÉCOUVRIR <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-content">
+                                <a href="à visiter.html"><i class="fas fa-map-marked-alt"></i> À VISITER</a>
+                                <a href="Activité.html" class="active"><i class="fas fa-hiking"></i> ACTIVITÉS</a>
+                            </div>
+                        </li>
+                        
+                        <li><a href="reservation.html"><i class="fas fa-calendar-check"></i> RÉSERVER</a></li>
+                        
+                        <li class="dropdown">
+                            <a href="#" aria-expanded="false" aria-haspopup="true"><i class="fas fa-star"></i> TÉMOIGNAGES <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-content">
+                                <a href="Avis.html"><i class="fas fa-comment"></i> VOS AVIS</a>
+                                <a href="gallerie.html"><i class="fas fa-camera"></i> GALLERIE</a>
+                            </div>
+                        </li>
+                        
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> CONTACT</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="language-selector">
+                    <label for="language-select" class="sr-only">Choisir la langue</label>
+                    <select id="language-select">
+                        <option value="fr">Français</option>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Activités en Casamance</h1>
+            <p>Découvrez une multitude d'expériences uniques au cœur de la région la plus verdoyante du Sénégal</p>
+        </div>
+    </section>
+
+    <!-- Activités -->
+    <section class="activities">
+        <div class="container">
+            <h2 class="section-title">Explorez nos activités</h2>
+            <p class="section-subtitle">Des plages de sable fin aux forêts sacrées, vivez des moments inoubliables</p>
+            
+            <div class="activities-grid">
+                <article class="activity-card">
+                    <div class="activity-img">
+                        <img src="plage.jpg" alt="Activités balnéaires sur la plage de Cap Skirring">
+                        <span class="activity-category">Plage & Mer</span>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Activités balnéaires</h3>
+                        <p>Profitez des plus belles plages de Casamance :</p>
+                        <ul>
+                            <li>Baignade et farniente à Cap Skirring, Kafountine, Abéné</li>
+                            <li>Surf et bodyboard à Abéné et Cap Skirring</li>
+                            <li>Balade en pirogue sur le fleuve Casamance</li>
+                            <li>Pêche artisanale avec les pêcheurs locaux</li>
+                            <li>Excursions en bateau vers les îles (Carabane, Niomoune)</li>
+                        </ul>
+                        <a href="reservation.html" class="btn">Réserver cette activité</a>
+                    </div>
+                </article>
+                
+                <article class="activity-card">
+                    <div class="activity-img">
+                        <img src="nature.jpg" alt="Randonnée dans le Parc National de Basse-Casamance">
+                        <span class="activity-category">Nature</span>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Nature et écotourisme</h3>
+                        <p>Immersion au cœur de la nature préservée :</p>
+                        <ul>
+                            <li>Randonnées dans le Parc National de Basse-Casamance</li>
+                            <li>Observation des oiseaux (flamants roses, pélicans)</li>
+                            <li>Visite des forêts sacrées (Diembering, Oussouye)</li>
+                            <li>Découverte des rizières traditionnelles Diola</li>
+                            <li>Camping écologique en bord de fleuve</li>
+                        </ul>
+                        <a href="reservation.html" class="btn">Réserver cette activité</a>
+                    </div>
+                </article>
+                
+                <article class="activity-card">
+                    <div class="activity-img">
+                        <img src="culture.jpg" alt="Case traditionnelle Diola à étage à Mlomp">
+                        <span class="activity-category">Culture</span>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Culture et traditions</h3>
+                        <p>Plongez dans la richesse culturelle de la Casamance :</p>
+                        <ul>
+                            <li>Visite des villages Diola (Mlomp, Enampor, Oussouye)</li>
+                            <li>Participation aux cérémonies traditionnelles</li>
+                            <li>Découverte des cases à étage de Mlomp</li>
+                            <li>Ateliers d'artisanat (vannerie, poterie, sculpture)</li>
+                            <li>Festival d'Abéné (Festival des Tambours)</li>
+                            <li>Dégustation de la gastronomie locale</li>
+                        </ul>
+                        <a href="reservation.html" class="btn">Réserver cette activité</a>
+                    </div>
+                </article>
+                
+                <article class="activity-card">
+                    <div class="activity-img">
+                        <img src="sport.jpg" alt="VTT dans les sentiers de Ziguinchor">
+                        <span class="activity-category">Sports</span>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Sports et aventure</h3>
+                        <p>Des activités pour les amateurs de sensations fortes :</p>
+                        <ul>
+                            <li>VTT dans les sentiers entre Ziguinchor et Cap Skirring</li>
+                            <li>Kayak dans les bolongs (mangroves)</li>
+                            <li>Randonnées à pied ou à cheval</li>
+                            <li>Observation animalière dans les zones protégées</li>
+                        </ul>
+                        <a href="reservation.html" class="btn">Réserver cette activité</a>
+                    </div>
+                </article>
+                
+                <article class="activity-card">
+                    <div class="activity-img">
+                        <img src="musique.jpg" alt="Soirée musicale traditionnelle">
+                        <span class="activity-category">Festivités</span>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Festivités et musique</h3>
+                        <p>Vivez au rythme de la Casamance :</p>
+                        <ul>
+                            <li>Soirées reggae à Kafountine</li>
+                            <li>Concerts de musique traditionnelle à Ziguinchor</li>
+                            <li>Participation aux fêtes locales</li>
+                            <li>Ateliers de percussions et danses africaines</li>
+                        </ul>
+                        <a href="reservation.html" class="btn">Réserver cette activité</a>
+                    </div>
+                </article>
+                
+                <article class="activity-card">
+                    <div class="activity-img">
+                        <img src="bienetre.jpg" alt="Yoga sur la plage au coucher du soleil">
+                        <span class="activity-category">Bien-être</span>
+                    </div>
+                    <div class="activity-content">
+                        <h3>Spiritualité et bien-être</h3>
+                        <p>Retrouvez votre équilibre en Casamance :</p>
+                        <ul>
+                            <li>Retraites spirituelles dans la nature</li>
+                            <li>Yoga et méditation sur la plage</li>
+                            <li>Massages traditionnels aux plantes locales</li>
+                            <li>Cures de bien-être à base de produits naturels</li>
+                        </ul>
+                        <a href="reservation.html" class="btn">Réserver cette activité</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="activity-info">
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Horaires</h4>
+                    <p>Activités disponibles toute l'année<br>Réservation recommandée 48h à l'avance</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-euro-sign"></i>
+                    <h4>Tarifs</h4>
+                    <p>À partir de 15€ par personne<br>Forfaits famille et groupe disponibles</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-users"></i>
+                    <h4>Guide</h4>
+                    <p>Guide local francophone inclus<br>Groupes de 2 à 12 personnes</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Sécurité</h4>
+                    <p>Équipements certifiés<br>Assurance responsabilité civile incluse</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Prêt à vivre l'aventure ?</h2>
+            <p>Contactez-nous pour personnaliser votre séjour selon vos envies</p>
+            <div class="cta-buttons">
+                <a href="reservation.html" class="btn btn-primary">Réserver maintenant</a>
+                <a href="contact.html" class="btn btn-secondary">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Casamance Découverte</h3>
+                    <p>Votre guide complet pour explorer la région naturelle et culturelle du Sénégal.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="casamance.html"><i class="fas fa-home"></i> Accueil</a></li>
+                        <li><a href="à visiter.html"><i class="fas fa-map-marked-alt"></i> À Visiter</a></li>
+                        <li><a href="Activité.html"><i class="fas fa-hiking"></i> Activités</a></li>
+                        <li><a href="reservation.html"><i class="fas fa-calendar-check"></i> Réserver</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> info@casamance-decouverte.com</li>
+                        <li><i class="fas fa-phone"></i> +221 33 123 45 67</li>
+                        <li><i class="fas fa-whatsapp"></i> +221 77 123 45 67</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ziguinchor, Casamance, Sénégal</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Inscrivez-vous pour recevoir nos offres spéciales</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">S'inscrire</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Casamance Découverte - Tous droits réservés | <a href="mentions-legales.html">Mentions légales</a> | <a href="confidentialite.html">Politique de confidentialité</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('main-nav').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+        
+        // Language selector
+        document.getElementById('language-select').addEventListener('change', function() {
+            if(this.value === 'en') {
+                window.location.href = 'activities.html';
+            }
+        });
+        
+        // Dropdown menu accessibility
+        document.querySelectorAll('.dropdown > a').forEach(function(dropdown) {
+            dropdown.addEventListener('click', function(e) {
+                if(window.innerWidth <= 768) {
+                    e.preventDefault();
+                    this.parentElement.classList.toggle('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
